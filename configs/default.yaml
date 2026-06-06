@@ -1,0 +1,35 @@
+# Default Configuration
+# ====================
+
+data:
+  test_size: 0.2
+  val_size: 0.1
+  random_state: 42
+  scale: true
+
+classification:
+  default_models:
+    - random_forest
+    - gradient_boosting
+    - xgboost
+  cv_folds: 5
+  scoring: accuracy
+
+regression:
+  default_models:
+    - random_forest
+    - gradient_boosting
+    - ridge
+  cv_folds: 5
+  scoring: r2
+
+clustering:
+  max_k: 10
+  default_eps: 0.5
+  default_min_samples: 5
+
+deep_learning:
+  epochs: 50
+  batch_size: 32
+  learning_rate: 0.001
+  early_stopping_patience: 10
